@@ -1,0 +1,17 @@
+# 密钥，绝对不能提交
+.env
+
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# PyCharm 配置
+.idea/
+
+# 生成的文件
+wordcount.json
+history.json
