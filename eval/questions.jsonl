@@ -1,0 +1,26 @@
+{"q": "为什么要建虚拟环境？", "source": "01_Python环境配置手册.md"}
+{"q": "Windows 下怎么激活虚拟环境？", "source": "01_Python环境配置手册.md"}
+{"q": "遇到 ModuleNotFoundError 怎么排查？", "source": "01_Python环境配置手册.md"}
+{"q": "为什么安装依赖要用 python -m pip 而不是 pip？", "source": "01_Python环境配置手册.md"}
+{"q": "Authorization 里 Bearer 后面少一个空格会怎样？", "source": "02_大模型API调用规范.md"}
+{"q": "temperature 设成 0 适合什么场景？", "source": "02_大模型API调用规范.md"}
+{"q": "接口返回 401 是什么原因？", "source": "02_大模型API调用规范.md"}
+{"q": "max_tokens 控制的是输入还是输出？", "source": "02_大模型API调用规范.md"}
+{"q": "RAG 离线阶段有哪几个步骤？", "source": "03_RAG技术说明.md"}
+{"q": "切片的相邻段之间为什么要重叠？", "source": "03_RAG技术说明.md"}
+{"q": "混合检索里的 RRF 怎么算分？", "source": "03_RAG技术说明.md"}
+{"q": "recall@K 这个指标是什么意思？", "source": "03_RAG技术说明.md"}
+{"q": "AI 应用开发初级岗位的薪资区间是多少？", "source": "04_AI应用开发岗位要求.md"}
+{"q": "单元测试覆盖率要求不低于多少？", "source": "05_团队协作规范.docx"}
+{"q": "怎么用 Docker 打包镜像并推送到仓库？", "source": ""}
+{"q": "Kubernetes 的自动扩缩容怎么配置？", "source": ""}
+{"q": "大模型微调时学习率一般设多少？", "source": ""}
+{"q": "公司的报销流程是怎样的？", "source": ""}
+{"q": "Vue 前端怎么和后端联调？", "source": ""}
+{"q": "多轮对话里怎么设计 Agent 的长期记忆？", "source": ""}
+{"q": "怎么导出依赖清单？", "source": "01_Python环境配置手册.md"}
+{"q": "402 状态码是什么意思？", "source": "02_大模型API调用规范.md"}
+{"q": "按标题切片有什么缺点？", "source": "03_RAG技术说明.md"}
+{"q": "上线前需要完成哪三项检查？", "source": "05_团队协作规范.docx"}
+{"q": "怎么给 Python 项目配置 CI/CD 流水线？", "source": ""}
+{"q": "Redis 缓存怎么做持久化？", "source": ""}

@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 import pares
-COUNK_SIZE=400
+COUNK_SIZE=300
 
 
 #拿到每条一信息
