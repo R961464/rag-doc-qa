@@ -1,0 +1,195 @@
+================================================================================
+VMware less 练习大文本文件
+用途：练习 linux less 命令，翻页、上下滚动、查找字符串、退出等操作
+================================================================================
+Linux less 常用快捷键：
+空格键：向下翻一页
+b：向上翻一页
+回车：向下一行
+k：向上一行
+g：跳到文件开头
+G：跳到文件末尾
+/关键词：向下搜索关键词
+?关键词：向上搜索关键词
+n：下一个匹配结果
+N：上一个匹配结果
+q：退出less
+
+--------------------------------------------------------------------------------
+Line 1: The Linux less command is a pager program used to view text files interactively.
+Line 2: It is more powerful than the original more command.
+Line 3: You can scroll forward and backward through the file freely.
+Line 4: Less supports searching text inside the file.
+Line 5: It does not read the entire file into memory at once, so it works well for huge files.
+Line 6: This file is created for practicing less inside VMware virtual machine.
+Line 7: VMware can run Linux distributions like CentOS, Ubuntu, Debian.
+Line 8: Virtual machines help us learn Linux safely without affecting host operating system.
+Line 9: Basic Linux commands: ls, cd, pwd, cat, less, head, tail, mkdir, rm.
+Line 10: ls lists directory contents.
+Line 11: cd changes working directory.
+Line 12: pwd prints current working directory path.
+Line 13: cat prints whole file to terminal.
+Line 14: head shows first lines of a file.
+Line 15: tail shows last lines of a file.
+Line 16: mkdir creates new directory.
+Line 17: rm removes files or directories.
+Line 18: Linux file system is a tree structure starting from root /.
+Line 19: /etc stores system configuration files.
+Line 20: /home contains user home directories.
+Line 21: /var stores variable data like logs.
+Line 22: /bin has essential user binaries.
+Line 23: /usr contains user programs and data.
+Line 24: /tmp is temporary file storage, cleared on reboot.
+Line 25: Linux permissions: read, write, execute for owner, group, others.
+Line 26: chmod changes file permission bits.
+Line 27: chown changes file owner and group.
+Line 28: User account management: useradd, userdel, passwd.
+Line 29: Process management: ps, top, kill.
+Line 30: ps snapshot of running processes.
+Line 31: top real-time system monitor.
+Line 32: kill send signal to terminate process.
+Line 33: Network commands: ip addr, ping, netstat, ss.
+Line 34: ip addr check network interface IP address.
+Line 35: ping test connectivity to another host.
+Line 36: Package managers: yum for CentOS, apt for Ubuntu.
+Line 37: yum install package-name to install software.
+Line 38: apt install package-name for Debian family systems.
+Line 39: Linux logs are very important for troubleshooting.
+Line 40: Log files usually under /var/log/.
+Line 41: Systemd is modern Linux system and service manager.
+Line 42: systemctl start service-name to start service.
+Line 43: systemctl enable service-name auto start on boot.
+Line 44: systemctl status service-name check service state.
+Line 45: Vim is a popular text editor on Linux.
+Line 46: Vim has normal mode, insert mode, command mode.
+Line 47: SSH protocol for remote login to Linux server.
+Line 48: ssh username@ip-address connect remote machine.
+Line 49: SCP copy files between hosts over ssh.
+Line 50: Firewall: firewalld on CentOS, ufw on Ubuntu.
+Line 51: Backup strategy: tar command to archive files.
+Line 52: tar -zcvf archive.tar.gz folder/ create compressed package.
+Line 53: tar -zxvf archive.tar.gz extract compressed package.
+Line 54: Disk check: df check disk usage, du check directory size.
+Line 55: df -h show disk space in human readable format.
+Line 56: du -sh * show size of each item in current folder.
+Line 57: Hardware information: lscpu, free, lspci.
+Line 58: lscpu view CPU information.
+Line 59: free -h view memory usage.
+Line 60: Bash shell is default shell on most Linux.
+Line 61: Environment variables like PATH, HOME, USER.
+Line 62: PATH controls where shell looks for executable programs.
+Line 63: Write simple bash scripts to automate repetitive tasks.
+Line 64: Use #!/bin/bash at the top of shell script file.
+Line 65: Use chmod +x script.sh to add execute permission.
+Line 66: Pipe symbol | send output from one command to another.
+Line 67: Example: ps aux | less, view process list with less.
+Line 68: Redirect output > write to file, >> append to file.
+Line 69: echo "text" > test.txt overwrite file content.
+Line 70: echo "text" >> test.txt append new line.
+Line 71: Regular expression used in grep, sed, awk.
+Line 72: grep search lines contain matching pattern.
+Line 73: sed stream editor modify text.
+Line 74: awk powerful text processing language.
+Line 75: Cron job for scheduled tasks on Linux.
+Line 76: crontab -e edit user scheduled jobs.
+Line 77: Cron format: minute hour day month weekday command.
+Line 78: SELinux is security module built into CentOS/RHEL.
+Line 79: SELinux can enforce access control rules.
+Line 80: Virtualization concept: host machine and guest VM.
+Line 81: VMware Workstation create virtual machine on Windows host.
+Line 82: VirtualBox another open source virtualization software.
+Line 83: KVM is Linux native kernel virtualization.
+Line 84: Hyper-V Microsoft virtualization platform.
+Line 85: Cloud computing uses virtualization heavily.
+Line 86: IaaS, PaaS, SaaS are cloud service models.
+Line 87: Containers like Docker different from virtual machine.
+Line 88: Docker share host kernel, lighter than VM.
+Line 89: Kubernetes orchestrate large number of containers.
+Line 90: Network types in VMware: NAT, Bridged, Host-only.
+Line 91: NAT mode: VM access internet via host IP.
+Line 92: Bridged mode: VM same network segment as host.
+Line 93: Host-only: VM can only communicate with host.
+Line 94: VMware snapshot save state of virtual machine.
+Line 95: Snapshot useful before dangerous system operation.
+Line 96: Do not keep too many snapshots, they take disk space.
+Line 97: Clone virtual machine to quickly deploy multiple Linux.
+Line 98: Linux disk partition: /boot, swap, root partition.
+Line 99: Swap partition acts as virtual memory.
+Line 100: Swap will be used when physical memory is full.
+
+================================================================================
+下面重复大量内容来增大文件体积，方便less练习翻页
+================================================================================
+Repeat block 01
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 02
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 03
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 04
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 05
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 06
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 07
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 08
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 09
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+Repeat block 10
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text. Linux less command practice text.
+
+================================================================================
+End of file
+================================================================================

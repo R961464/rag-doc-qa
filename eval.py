@@ -36,7 +36,7 @@ def main():
         order = np.argsort(-scores)[:K]
         top_src = [chunks[i]["source"] for i in order]
         top1 = float(scores[order[0]])
-        margin = float(scores[order[0]] - scores[order[1]])
+        margin = float(scores[order[0]] - scores[order[1]]) if K>=2 else 0.0
 
         record = {"q": item["q"], "top1": top1, "margin": margin}
 
