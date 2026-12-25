@@ -42,7 +42,7 @@ def records_docx(path):
     return records
 
 def main():
-    out=Path("output/parsed02.json")
+    out=Path("output/parsed02.jsonl")
     all_records = []
     for p in Path("docs").iterdir():
         if p.suffix == ".md":
