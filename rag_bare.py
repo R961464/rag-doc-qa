@@ -1,4 +1,4 @@
-from pygments.styles import material
+from pygments.styles import material  #语法高亮器
 
 import chunk
 import os
@@ -6,7 +6,7 @@ os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
 
 from typing import Literal
 from langchain_openai import ChatOpenAI
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field       #根据一个画像步骤走
 import json
 from pathlib import Path
 

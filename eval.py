@@ -21,6 +21,7 @@ def load_jsonl(path):
 def main():
     chunks = load_jsonl(BASE / "output" / "chunks.jsonl")
     questions = load_jsonl(BASE / "eval" / "questions.jsonl")
+    print(type(questions))
     vecs = np.load(BASE / "output" / "embedding.npy")
     model = SentenceTransformer("BAAI/bge-small-zh-v1.5")
 
