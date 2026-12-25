@@ -56,6 +56,11 @@ def merge_chunks(records,size=COUNK_SIZE):
                        "page_end": page_end, "text": buf.strip()})
 
     return chunks
+#把打包好的块储存到json文件
+def save_chunks(chunks, path="output/chunks.jsonl"):
+    with open(path, "w", encoding="utf-8") as f:
+        for chunk in chunks:
+            f.write(json.dumps(chunk, ensure_ascii=False)+ "\n")
 
 if __name__ == "__main__":
     records = load_records()
@@ -65,5 +70,8 @@ if __name__ == "__main__":
     print("chunks:", len(chunks))
     print("min/max/avg:", min(lens), max(lens), round(sum(lens) / len(lens), 1))
 
-name01=__name__
-print(name01)
+    save_chunks(chunks)
+    print("jsonl 行数:", len(Path("output/chunks.jsonl").read_text(encoding="utf-8").splitlines()))
+    origin = sum(len(r["text"]) for r in records)
+    total = sum(len(c["text"]) for c in chunks)
+    print("原文", origin, "落袋", total, "差", total - origin, "应等于", len(records) - len(chunks))
