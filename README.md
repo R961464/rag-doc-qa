@@ -101,6 +101,10 @@ docker run -d --name docpilot -p 8501:8501 --env-file ..\.env docpilot:v1
 
 打开 `http://localhost:8501`。镜像里已包含依赖与模型；`.env` 不进镜像，运行时才传入。
 
+## 演示
+
+[DocPilot 2 分钟演示视频（Docker 现场演示，GitHub Release）](https://github.com/R961464/rag-doc-qa/releases/tag/v1.0)
+
 ## 已知局限
 
 - 语料小（5 份文档 / 25 块），评测数字不能外推到真实场景
