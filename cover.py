@@ -8,20 +8,17 @@ import json
 from pathlib import Path
 
 rows=[]
-for line in Path('./output/chunks.jsonl').read_text(encoding="utf-8").splitlines():
-    if not line.strip():
-        continue
-    rows.append(json.loads(line))
+for line in Path('./output/chunks.jsonl').read_text(encoding='utf-8').splitlines():
+    if line.strip():
+        rows.append(json.loads(line))
 
 stats={}
-for chunk in rows:
-    src=chunk["source"]
+for row in rows:
+    src=row['source']
     if src not in stats:
         stats[src]=[0,0]
     stats[src][0]+=1
-    stats[src][1]+=chunk["page_end"]-chunk["page_start"]+1
-
+    stats[src][1]+=row['page_end']-row['page_start']+1
 result=sorted(stats.items(),key=lambda kv:kv[1][1],reverse=True)[:3]
-
-for src,(n,pages) in result:
-    print(f"{src} | {n} | {pages}")
+for src,(chunk,pages) in result:
+    print(src,chunk,pages)

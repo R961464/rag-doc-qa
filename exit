@@ -1,3 +1,0 @@
-[33m870d605[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m feat：Streamlit 界面+FastAPI/ask接口
-[33md8dd43b[m[33m ([m[1;31morigin/main[m[33m)[m docs: README + requirements
-[33m0bcf47e[m fix: 修正评测集 4 条误标；hit@1=21/22；报告加修订记录

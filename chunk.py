@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-import pares
+import parse
 COUNK_SIZE=300
 
 
